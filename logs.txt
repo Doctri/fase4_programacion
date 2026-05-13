@@ -1,0 +1,4 @@
+2026-05-12 12:07:49,523 - ERROR - El nombre está vacío
+2026-05-12 12:07:49,524 - ERROR - Correo inválido
+2026-05-12 12:07:49,524 - ERROR - Precio inválido
+2026-05-12 12:07:49,524 - ERROR - Duración inválida
